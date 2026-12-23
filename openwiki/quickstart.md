@@ -6,12 +6,16 @@ tags: [bicycle, visualization, local]
 sources:
   - id: openwiki-source-23775c3de52f3ab95a13cb8b
     resource: repo://README.md
+  - id: openwiki-source-d0a3e0a562bf9618b0522155
+    resource: repo://REPO-NOTES.md
+  - id: openwiki-source-8963e00a520ba6fd54c2ab71
+    resource: repo://REVIEW.md
   - id: openwiki-source-54631e6ebf1d3b815c4a5eed
     resource: repo://src/App.tsx
-generated: { by: "codex", at: "2026-10-19T12:42:53.720Z" }
+generated: { by: "codex", at: "2026-10-19T15:25:07.591Z" }
 verified:
   - by: openwiki/0.7.2
-    at: 2026-10-19T12:49:33.437Z
+    at: 2026-10-19T15:42:18.732Z
 ---
 
 # BikeStyler: start here
@@ -25,3 +29,11 @@ For quick styling on a phone, open a prepared bicycle, choose a component and us
 The [catalogue guide](../CATALOGUE.md#research-listings) distinguishes the 100 reviewed records from 4,454 source listings and their explicit variants. New source cards use labelled generic previews where supported; manufacturer reference photographs are not bundled. Start with the [phone workflow](../docs/USER-GUIDE.md#on-a-phone), [setup and offline commands](../docs/DEVELOPMENT.md) or [dated update evidence](../docs/UPDATE-REPORT.md).
 
 [Architecture](architecture/system.md) · [Testing and limitations](operations/use-and-verify.md)
+
+## Repository notes and explained reviews
+
+Use [repository notes](../REPO-NOTES.md) to find maintained authorities and
+[the review contract](../REVIEW.md) for correctness/security evidence,
+plain-language before/after explanations, draft fix tasks and human integration
+review. These instructions do not enable inference or expand runtime permissions.
+Queued reviews remain blocked while the local reviewer is unqualified.

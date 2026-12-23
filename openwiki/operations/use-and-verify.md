@@ -10,14 +10,18 @@ sources:
     resource: repo://docs/LICENSING.md
   - id: openwiki-source-a7d435908d0721e4eb6a0989
     resource: repo://docs/TESTING.md
+  - id: openwiki-source-d0a3e0a562bf9618b0522155
+    resource: repo://REPO-NOTES.md
   - id: openwiki-source-37d161eee67fb0cdf9b82ae2
     resource: repo://research/catalogue-review.json
+  - id: openwiki-source-8963e00a520ba6fd54c2ab71
+    resource: repo://REVIEW.md
   - id: openwiki-source-61536db03c492eb260d2d49d
     resource: repo://tests/browser/catalogue-mobile.spec.ts
-generated: { by: "codex", at: "2026-10-19T12:42:53.720Z" }
+generated: { by: "codex", at: "2026-10-19T15:25:07.591Z" }
 verified:
   - by: openwiki/0.7.2
-    at: 2026-10-19T12:49:33.437Z
+    at: 2026-10-19T15:42:18.732Z
 ---
 
 # Verification, assets and maintenance
@@ -37,3 +41,11 @@ The metadata importer verifies the source archive and emits committed local JSON
 LAB's bounded implementation attempts hit snapshot size and then the whole-host RAM guard. No model patch was accepted. Codex completed and checked the implementation directly; model limits were preserved. This result and the distinction between document staging, native wiki generation and downstream indexing are documented in [maintenance](../../docs/MAINTENANCE.md).
 
 [Architecture and state](../architecture/system.md) · [Start here](../quickstart.md)
+
+## Repository notes and explained reviews
+
+Use [repository notes](../../REPO-NOTES.md) to find maintained authorities and
+[the review contract](../../REVIEW.md) for correctness/security evidence,
+plain-language before/after explanations, draft fix tasks and human integration
+review. These instructions do not enable inference or expand runtime permissions.
+Queued reviews remain blocked while the local reviewer is unqualified.

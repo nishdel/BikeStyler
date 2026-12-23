@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "pageVersion": "sha256:1fdc86c3a1173af5de0a7b8e9b59d6e03fbcd0b3a42c2306d480adc1fb1ee77c",
+  "pageVersion": "sha256:21e97237bd3777c6b61323cd28e7d69cf05fe38deae22e6f6121a9443e982960",
   "claims": [
     {
       "id": "claim_4c6cf39cd0bf45b0b8f2e20e70529cf9",
@@ -43,10 +43,24 @@
           "version": "repo-file-v1:sha256:297e6b31f0009161df4d3ab3c3fcaabf316706daeabf499b48dcbb022482bb93"
         }
       ]
+    },
+    {
+      "id": "claim_6ad85bfa61bf4b6d9d3fac9053db17aa",
+      "statement": "Maintained repository notes route to canonical sources and the review contract requires candidate evidence, explained changes, draft fixes and human integration review without granting runtime permissions.",
+      "evidence": [
+        {
+          "resource": "repo://REPO-NOTES.md",
+          "version": "repo-file-v1:sha256:4e2659dde94ed033cbdc6e507bdc08cb8dc52289bab732f6a3f2791066fb62ac"
+        },
+        {
+          "resource": "repo://REVIEW.md",
+          "version": "repo-file-v1:sha256:3d7d5f3f34b12263fb8c4fe9314fa12da039f55bd13fb86138b4bcf7fb8fca9a"
+        }
+      ]
     }
   ],
   "verification": {
     "by": "openwiki/0.7.2",
-    "at": "2026-10-19T12:49:33.437Z"
+    "at": "2026-10-19T15:42:18.732Z"
   }
 }
